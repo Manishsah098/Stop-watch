@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#0F111E</color>
+    <color name="card_bg">#181B2B</color>
+    <color name="btn_bg">#1E2235</color>
+    <color name="accent_mint">#00D4AA</color>
+    <color name="accent_purple">#9B6DFF</color>
+    <color name="accent_pink">#FF527F</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_secondary">#8C97A9</color>
+    
+    <!-- Active / Inactive states -->
+    <color name="btn_active_start">#00D4AA</color>
+    <color name="btn_active_stop">#FF527F</color>
+    <color name="btn_active_reset">#9B6DFF</color>
+    <color name="btn_active_lap">#3D4566</color>
+    <color name="btn_inactive">#252839</color>
+    
+    <color name="text_active">#FFFFFF</color>
+    <color name="text_inactive">#5A5E78</color>
+</resources>
